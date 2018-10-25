@@ -1,3 +1,3 @@
 Welcome to the phzlab wiki!
 
-* [[Importing data|import]]
+* [[Importing Data|Importing Data]]
