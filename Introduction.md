@@ -28,15 +28,15 @@ PHZ =
       condition: -
         session: -
          trials: -
-         region: [11 struct]
+         region: [1x1 struct]
           times: []
            data: []
           units: ''
           srate: []
-           resp: [11 struct]
-           proc: [11 struct]
-            lib: [11 struct]
-            etc: [11 struct]
+           resp: [1x1 struct]
+           proc: [1x1 struct]
+            lib: [1x1 struct]
+            etc: [1x1 struct]
         history: {'29-Oct-2018 11:36:25 phz_create.m>> PHZ structure created.'}
 ```
 
