@@ -4,8 +4,6 @@ PHZLAB was created to analyze multi-trial time-series data (a trials-by-time num
 
 ## The PHZ struct
 
-The `PHZ` struct has the following fields:
-
 To create a blank `PHZ` struct, type the following into a MATLAB command window:
 
 ```matlab
