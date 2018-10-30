@@ -40,7 +40,7 @@ PHZ =
         history: {'29-Oct-2018 11:36:25 phz_create.m>> PHZ structure created.'}
 ```
 
-### `PHZ` Fields
+### PHZ Fields
 
 | Field       | Type                          | Description                                                                                                                                                                                                                                                                                                                                                                                                            |
 | ----------- | --------------------------    | -----------                                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -62,7 +62,7 @@ PHZ =
 | etc         | struct                        | Empty. This is for any other information you would like to keep with this `PHZ`. PHZLAB never touches this field.                                                                                                                                                                                                                                                                                                      |
 | history     | cell                          | List of strings that form a log of everything that has happened to this `PHZ`. Unlike `PHZ.proc`, `PHZ.history` also includes information about when the file was saved or loaded, metadata changes, and timestamps.                                                                                                                                                                                                   |
 
-### `PHZ.resp` Fields
+### PHZ.resp Fields
 
 These fields are intended to hold participants' behavioural responses to each trial. There is space for 5 responses, as well as the accuracy and reaction time of each. These fields be filled manually (i.e., PHZLAB will not do this for you). Having these data in the `PHZ` allows you to 1) plot these data, and 2) subset the physiological data (`PHZ.data`) according to accuracy or reaction time.
 
@@ -72,7 +72,7 @@ These fields are intended to hold participants' behavioural responses to each tr
 | q1_acc | numeric | A list, the same length as the number of trials in `PHZ.data`, with the accuracy of the participant's answer. |
 | q1_rt  | numeric | A list, the same length as the number of trials in `PHZ.data`, with the reaction time of the participant's response. |
 
-### `PHZ.lib` Fields
+### PHZ.lib Fields
 
 These fields hold information that is used frequently by PHZLAB's functions. `PHZ.tags` is used to differentiate trials from one another based on the various grouping variables (participant, group, condition, session, trials). It should contain a label for each trial.
 
@@ -94,7 +94,7 @@ The reason these tags are 'hidden' in the lib field is that when you type `PHZ` 
 | spec.trials      | cell of strings            | As above.                                                                                                                       |
 | spec.region      | cell of strings            | As above, but for colouring the background of each region. |
 
-### Presets (`PHZ.lib.plots` & `PHZ.lib.tables`)
+### Presets (PHZ.lib.plots & PHZ.lib.tables)
 
 One of the goals of PHZLAB is to be able quickly switch between different analysis pipelines. However, some processing routines (e.g., filtering) are irreversible; testing different filtering parameters thus requires making a copy of the `PHZ` variable and filtering each one differently. To solve this problem, PHZLAB allows the specification of *presets* which can be called from the `phz_plot` and `phz_writetable` functions (see the helps sections of these functions for the syntax).
 
