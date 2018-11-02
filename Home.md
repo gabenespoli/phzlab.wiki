@@ -1,14 +1,11 @@
+*This wiki is still a work in progress, so keep checking back.*
+
 Welcome to the phzlab wiki!
 
-*Note that the wiki is still a work in progress, so tread carefully.*
-
 * [[Introduction|Introduction]]
-
-* [[Quickstart|Command-Line-Walkthrough]]
-
+* [[Quickstart|Quickstart]]
+* [[How to Use Presets|Presets]]
+* [[List of Functions|List-of-Functions]]
 * Example Pipelines
     * [[Biopac Physiological Data (Skin Conductance)|Example-Pipeline-for-Biopac-Skin-Conductance]]
     * [[Auditory Brainstem Recordings|Example-Pipeline-for-ABR]]
-
-* [[How to Use Presets|Presets]]
-
