@@ -107,11 +107,11 @@ phz_plot(PHZ, 'rej20')
 
 ## PHZLAB functions
 
-Most PHZLAB functions operate on the PHZ variable and start with 'phz\_'. For example:
+Most PHZLAB functions operate on the PHZ variable and start with 'phz_'. For example:
 
 ```matlab
 % subtract the mean of the baseline region
-PHZ = phz\_blsub(PHZ);
+PHZ = phz_blsub(PHZ);
 ```
 
-This means that a) PHZLAB can change all the metadata as well as the actual data (e.g., adding a `PHZ.proc.blsub` field), and b) function names are likely unique and won't override others. It also means that PHZLAB can run `phz\_check`, which makes sure that the `PHZ` struct is in good shape. If you ever need to modify `PHZ` manually, it can be a good idea to run `PHZ = phz\_check(PHZ);` afterwards.
+This means that a) PHZLAB can change all the metadata as well as the actual data (e.g., adding a `PHZ.proc.blsub` field), and b) function names are likely unique and won't override others. It also means that PHZLAB can run `phz_check`, which makes sure that the `PHZ` struct is in good shape. If you ever need to modify `PHZ` manually, it can be a good idea to run `PHZ = phz_check(PHZ);` afterwards.
