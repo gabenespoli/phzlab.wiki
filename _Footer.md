@@ -1,1 +1,1 @@
-[[Home (Table of Contents)|Home]]
+[[< Wiki Home|Home]]
