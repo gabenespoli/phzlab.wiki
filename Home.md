@@ -1,6 +1,4 @@
-*This wiki is still a work in progress, so keep checking back.*
-
-Welcome to the phzlab wiki!
+Welcome to the PHZLAB wiki!
 
 * [[Introduction|Introduction]]
 * [[Quickstart|Quickstart]]
