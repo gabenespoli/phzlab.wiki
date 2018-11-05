@@ -2,7 +2,8 @@
 * [[Introduction|Introduction]]
 * [[Quickstart|Quickstart]]
 * [[How to Use Presets|Presets]]
-* [[List of Functions|List-of-Functions]]
 * Example Pipelines
-    * [[Biopac Physiological Data (Skin Conductance)|Example-Pipeline-for-Biopac-Skin-Conductance]]
-    * [[Auditory Brainstem Recordings|Example-Pipeline-for-ABR]]
+    * [[Looping many data files|Example-Looping-Files]]
+    * [[Biopac Physiological Data (Skin Conductance)|Example-Biopac-Skin-Conductance]]
+    * [[Auditory Brainstem Recordings|Example-Biopac-ABR]]
+* [[List of Functions|List-of-Functions]]
