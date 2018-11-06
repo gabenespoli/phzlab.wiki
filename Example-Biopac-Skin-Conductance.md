@@ -1,6 +1,5 @@
 This is an example analysis pipeline for skin conductance (SC) data collected using Biopac, and is based on [this script](https://github.com/gabenespoli/physiohearingaids/blob/master/analysis/ec_phz_create.m). It concerns loading a single Biopac file into PHZLAB, doing some preprocessing, and saving or returning the resultant PHZ variable. This tutorial is presented with looping in mind, and is intended to work together with the [[looping example|Example-Looping-Files]].
 
-
 ## 1. Organize your files
 
 ### Convert Biopac AcqKnowledge files to MATLAB files
@@ -9,7 +8,7 @@ The first step with Biopac data is to convert your AcqKnowledge (.acq) files int
 
 ```matlab
 % on my Mac, data files are in the folder /Users/myname/Documents/mystudy/data
-rawDataFolder = fullfile('~', 'Documents', 'mystudy', 'data');
+rawDataFolder = fullfile('~', 'Documents', 'mystudy', 'data', 'raw');
 ```
 
 ### Naming convention for filenames
@@ -51,10 +50,91 @@ Setting the `'filetype'` to `'acq'` tells PHZLAB that this MATLAB file was saved
 
 ## 3. Do some preprocessing
 
+### 3-1 Filtering
 
+If you are going to filter your data then it is usually a good idea to do it first. Once the data are epoched and if the epochs are relatively short, filtering will distort the beginning and end of each trial (edge effects).
 
+```matlab
+% apply a 1 Hz high-pass filter
+PHZ = phz_filter(PHZ, [1 0 0]);
+```
 
+### 3-2 Epoching
 
+Epoching is the process of splitting continuous data into separate epochs, or trials. PHZLAB requires that a) your trials are all the same length, and b) know the time of each trial. Finding these times is a process all its own, and PHZLAB has some functions that can help with this. See the [[Finding Epoch Times|Finding-Epoch-Times]] tutorial.
 
+```matlab
+% get epoch times with custom function
+times = getEpochTimes(fname); % times are returned in seconds
 
+% epoch spans from 1 second prior to 7 seconds after the epoch time
+extractWindow = [-1 7];
 
+% split data into epochs
+PHZ = phz_epoch(PHZ, times, extractWindow);
+```
+
+### 3-3 Get Trial Labels
+
+Now that the data are split into trials, we will likely want to label each trial according to the stimulus that was played. PHZLAB expects that these labels are a vector, cell array, or categorical array. Obtaining these labels is out of the scope of PHZLAB. The `phz_labels` function will make sure the labels fit the number of trials before adding them, and will update `PHZ.history`.
+
+```matlab
+% get trial labels with custom function
+labels = getTrialLabels(fname);
+PHZ = phz_labels(PHZ, labels);
+```
+
+### 3-4 Set Time Regions of Interest
+
+It can be handy to specify some time regions of interest directly in the PHZ struct. By specifying these windows in `PHZ.region`, we can use the strings `'baseline'` and '`target`' when interacting with PHZLAB, instead of specifying the exact window every time. In our SC example, the trials may have been structured so that there is a 1-second baseline period before stimulus onset and the stimulus extends for 4 seconds. We also know that SC responses tend to lag by about 2 seconds, so we would like to start our analysis window 2 seconds late.
+
+```matlab
+PHZ.region.baseline = [-1 0];
+PHZ.region.target = [2 6];
+```
+
+### 3-5 Add Presets
+
+This is where PHZLAB really shines. By adding plot and table presets, it is easy to apply, compare, and modify different processing pipelines. Please see the [[presets|Presets]] tutorial for more details. Note that there are more efficient ways to write the code below.
+
+```matlab
+PHZ.lib.plots.myplot.reject = 10;
+PHZ.lib.plots.myplot.blsub = 'baseline';
+PHZ.lib.plots.myplot.region = 'target';
+PHZ.lib.plots.myplot.feature = 'mean';
+PHZ.lib.plots.myplot.sigstar = 'unpaired';
+PHZ.lib.plots.myplot.fontsize = 18;
+PHZ.lib.plots.myplot.pretty = true;
+PHZ.lib.plots.myplot.save = true;
+
+PHZ.lib.tables.mytable.reject = 10;
+PHZ.lib.tables.mytable.blsub = 'baseline';
+PHZ.lib.tables.mytable.region = 'target';
+PHZ.lib.tables.mytable.feature = 'mean';
+PHZ.lib.tables.mytable.filename = 'mytable.csv';
+PHZ.lib.tables.mytable.save = true;
+```
+
+### 3-6 Save the PHZ struct
+
+This is a good time to save the PHZ struct as a .phz file.
+
+```matlab
+% folder to put phzfiles (make sure this folder exists first)
+phzFilesFolder = fullfile('~', 'Documents', 'mystudy', 'data', 'phzfiles');
+
+% use the same filename as the raw data, but .phz instead
+[pathstr, name, ~] = fileparts(fname);
+savename = fullfile(pathstr, [name, '.phz']);
+
+% save the file
+PHZ = phz_save(PHZ, savename);
+```
+
+If you want to come back and look at this particular file later, use `phz_load` to open it again.
+
+```matlab
+PHZ = phz_load('my_first_phz_file.phz');
+```
+
+From here, many PHZLAB files can be combined into a single one, allowing you to make plots and tables of the entire dataset together. This is discussed in the [[looping|Example-Looping-Files]] tutorial.
