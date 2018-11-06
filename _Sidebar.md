@@ -3,7 +3,8 @@
 * [[Quickstart|Quickstart]]
 * [[How to Use Presets|Presets]]
 * Example Pipelines
-    * [[Looping many data files|Example-Looping-Files]]
     * [[Biopac Physiological Data (Skin Conductance)|Example-Biopac-Skin-Conductance]]
     * [[Auditory Brainstem Recordings|Example-Biopac-ABR]]
+    * [[Looping many data files|Example-Looping-Files]]
+    * [[Extracting Epoch Times from an Audio Signal|Example-Extract-Epoch-Times]]
 * [[List of Functions|List-of-Functions]]
