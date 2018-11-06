@@ -6,5 +6,6 @@
     * [[Biopac Physiological Data (Skin Conductance)|Example-Biopac-Skin-Conductance]]
     * [[Auditory Brainstem Recordings|Example-Biopac-ABR]]
     * [[Looping many data files|Example-Looping-Files]]
-    * [[Extracting Epoch Times from an Audio Signal|Example-Extract-Epoch-Times]]
+    * [[Finding Epoch Times|Finding-Epoch-Times]]
+    * [[Visually Inspecting your Data|Visualization-Tools]]
 * [[List of Functions|List-of-Functions]]
