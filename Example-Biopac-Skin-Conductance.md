@@ -19,7 +19,7 @@ Make sure that your files are consistently named. Ideally, any grouping variable
 namestr = 'mystudy-participant-group-session';
 ```
 
-Note that the filenames cannot contain the words 'participant', 'group', 'condition', 'session', or 'trials' for this to work, and each label must be separated on both sides by some kind of delimiter. A hyphen (-) or an underscore (\_) are good choices.
+Note that for this to work, the filenames cannot contain the words 'participant', 'group', 'condition', 'session', or 'trials', and each label must be separated on both sides by some kind of delimiter. A hyphen (-) or an underscore (\_) are good choices.
 
 ### Channel
 
