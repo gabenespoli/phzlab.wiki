@@ -1,6 +1,6 @@
 * [[Introduction|Home]]
-* [[Quickstart|quickstart]]
-* [[Function Documentation|documentation]]
+* [[Quickstart|Quickstart]]
+* [[Function Documentation|Documentation]]
 * Example Preprocessing Scripts
     * [[Preprocessing Pipeline (Biopac)|Example-Preprocessing]]
     * [[Preprocessing Pipeline with Many Trials (i.e., FFR)|Example-Preprocessing-FFR]]
