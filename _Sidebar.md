@@ -1,11 +1,11 @@
-* [[Home|Home]]
-* [[Introduction|Introduction]]
-* [[Quickstart|Quickstart]]
-* [[How to Use Presets|Presets]]
-* Example Pipelines
-    * [[Biopac Physiological Data (Skin Conductance)|Example-Biopac-Skin-Conductance]]
-    * [[Auditory Brainstem Recordings|Example-Biopac-ABR]]
+* [[Introduction|Home]]
+* [[Quickstart|quickstart]]
+* [[Function Documentation|documentation]]
+* Example Preprocessing Scripts
+    * [[Preprocessing Pipeline (Biopac)|Example-Preprocessing]]
+    * [[Preprocessing Pipeline with Many Trials (i.e., FFR)|Example-Preprocessing-FFR]]
     * [[Looping many data files|Example-Looping-Files]]
     * [[Finding Epoch Times|Finding-Epoch-Times]]
+* Example Analysis Scripts
+    * [[Using Presets|Presets]]
     * [[Visually Inspecting your Data|Visualization-Tools]]
-* [[List of Functions|List-of-Functions]]
