@@ -1,4 +1,4 @@
-Welcome to the PHZLAB wiki! See the sidebar for the table of contents.
+*Welcome to the PHZLAB wiki! See the sidebar for the table of contents.*
 
 # Introduction to PHZLAB
 
