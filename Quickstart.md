@@ -198,4 +198,4 @@ phz_writetable(PHZ, ...
 
 ## Presets
 
-Most of the above can be done using the presets feature, which allows for each switching between different analysis pipelines.
+Most of the above can be done using the presets feature, which allows for each switching between different analysis pipelines. See the [[presets tutorial|Presets]] for details.
