@@ -2,10 +2,10 @@
 * [[Quickstart|Quickstart]]
 * [[Documentation|Documentation]]
 * Preprocessing Tutorials
-    * [[Generic Pipeline|Tutorial-Preprocessing]]
-    * [[Looping the Pipeline|Tutorial-Looping-Files]]
-    * [[FFR Considerations|Tutorial-FFR]]
-    * [[Finding Epoch Times|Tutorial-Finding-Epoch-Times]]
+    * [[Generic Pipeline|Preprocessing]]
+    * [[Looping the Pipeline|Looping-Files]]
+    * [[FFR Considerations|Preprocessing-FFR]]
+    * [[Finding Epoch Times|Finding-Epoch-Times]]
 * Analysis Tutorials
-    * [[Using Presets|Tutorial-Presets]]
-    * [[Visualization Tools|Tutorial-Visualization]]
+    * [[Using Presets|Presets]]
+    * [[Visualization Tools|Visualization]]
