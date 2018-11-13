@@ -1,7 +1,7 @@
-Below is a complete list of functions that are included in PHZLAB, along with a
-short description of what it does. Documentation for each function is provided
-at the top of each file, and can be accessed using the links below. It can also
-be obtained from the MATLAB command window using the `help` command:
+Below is a complete list of user functions that are included in PHZLAB, along
+with a short description of what it does. Documentation for each function is
+provided at the top of each file, and can be accessed using the links below. It
+can also be obtained from the MATLAB command window using the `help` command:
 
 ```matlab
 >> help phz_create
