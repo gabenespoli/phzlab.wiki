@@ -1,6 +1,7 @@
 * [[Introduction|Home]]
 * [[Quickstart|Quickstart]]
 * [[Documentation|Documentation]]
+    * [[The PHZ struct|The-PHZ-struct]]
 * Preprocessing Tutorials
     * [[Generic Pipeline|Preprocessing]]
     * [[Looping the Pipeline|Looping-Files]]
