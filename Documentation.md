@@ -7,6 +7,11 @@ can also be obtained from the MATLAB command window using the `help` command:
 >> help phz_create
 ```
 
+Tutorials on how these functions work together can be found the sidebar menu of
+this wiki. Also included are tips on writing custom scripts to automate much of
+your analysis. These tutorials together with the below function references
+comprise PHZLAB's documentation.
+
 ## File I/O
 
 These functions are used to create, save, load, and generally manage PHZ files.
