@@ -46,7 +46,7 @@ PHZ = phz_create('file',        fname, ...
                  'filetype',    'acq');
 ```
 
-Setting the `'filetype'` to `'acq'` tells PHZLAB that this MATLAB file was saved from AcqKnowledge. This means that this MATLAB file contains other information like sampling rate, data type, and units are present, and PHZLAB will automatically copy this information to the PHZ struct. Additionally, it will infer the `PHZ.times` field based on the sampling rate and the size of the data matrix.
+Setting the `'filetype'` to `'acq'` tells PHZLAB that this MATLAB file was saved from AcqKnowledge. This means that this MATLAB file contains other information like sampling rate, data type, and units are present, and PHZLAB will automatically copy this information to the PHZ struct. Additionally, it will infer the `PHZ.times` field based on the sampling rate and the size of the data matrix. There are many other options for `phz_create` that can be found in the [documentation](https://github.com/gabenespoli/phzlab/blob/master/phz_create.m).
 
 ## 3. Do some preprocessing
 
