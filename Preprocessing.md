@@ -7,7 +7,7 @@ This is an example analysis pipeline for skin conductance (SC) data collected us
 The first step with Biopac data is to convert your AcqKnowledge (.acq) files into MATLAB (.mat) files. This can be done from AcqKnowedge by using the 'File > Save as...' menu. Save these MATLAB files in a logical place, you're going to need the filepath for your script.
 
 ```matlab
-% on my Mac, raw data files are in the folder /Users/myname/Documents/mystudy/data/raw
+% on my Mac, raw data files are in the folder /Users/myuser/Documents/mystudy/data/raw
 rawDataFolder = fullfile('~', 'Documents', 'mystudy', 'data', 'raw');
 ```
 
