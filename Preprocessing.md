@@ -13,7 +13,7 @@ rawDataFolder = fullfile('~', 'Documents', 'mystudy', 'data', 'raw');
 
 ### Naming convention for filenames
 
-Make sure that your files are consistently named. Ideally, any grouping variable labels for each file should be in the filename. PHZLAB is able to read these values automatically so that they don't have to be entered manually (or with a custom script) for each file. We're going to use the `namestr` option to tell PHZLAB where in the filename each grouping variable label is. For example, if your filename is 'mystudy-1-control-2.mat', which represents the participant number (1), group (control), and session (2), we can use the following value for the `namestr` variable:
+Make sure that your files are consistently named. Ideally, any grouping variable labels for each file should be in the filename. PHZLAB is able to read these values automatically so that they don't have to be entered manually (or with a custom script) for each file. We're going to use the `namestr` option to specify where teh grouping variable labels are in each filename. For example, if your filename is 'mystudy-1-control-2.mat', representing participant (1), group (control), and session (2), we can use the following value for the `namestr` variable:
 
 ```matlab
 namestr = 'mystudy-participant-group-session';
