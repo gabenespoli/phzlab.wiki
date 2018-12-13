@@ -1,4 +1,4 @@
-This is an example analysis pipeline for skin conductance (SC) data collected using Biopac, and is based on [this script](https://github.com/gabenespoli/physiohearingaids/blob/master/analysis/ec_phz_create.m). It concerns loading a single Biopac file into PHZLAB, doing some preprocessing, and saving or returning the resultant PHZ variable. This tutorial is presented with looping in mind, and is intended to work together with the [[looping example|Example-Looping-Files]].
+This is an example analysis pipeline for skin conductance (SC) data collected using Biopac, and is based on [this script](https://github.com/gabenespoli/physiohearingaids/blob/master/analysis/ec_phz_create.m). It loads a single Biopac file into PHZLAB, does some preprocessing, and saves or returns the resulting PHZ variable. The script is written with looping in mind, and is intended to work together with the [[looping example|Example-Looping-Files]].
 
 ## 1. Organize your files
 
